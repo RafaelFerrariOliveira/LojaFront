@@ -1,0 +1,64 @@
+.container {
+padding: 40px;
+}
+
+.formulario {
+
+
+display: flex;
+
+gap: 10px;
+
+margin-bottom: 20px;
+
+
+}
+
+.formulario input {
+
+
+padding: 10px;
+
+
+}
+
+.formulario button {
+
+
+padding: 10px;
+
+cursor: pointer;
+
+
+}
+
+table {
+
+
+width: 100%;
+
+border-collapse: collapse;
+
+
+}
+
+th,
+td {
+
+
+border: 1px solid #ddd;
+
+padding: 10px;
+
+
+}
+
+table button {
+
+
+margin-right: 5px;
+
+padding: 8px;
+
+
+}

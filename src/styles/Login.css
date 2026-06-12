@@ -1,0 +1,38 @@
+.login-container {
+height: 100vh;
+
+
+display: flex;
+
+justify-content: center;
+
+align-items: center;
+
+
+}
+
+.login-form {
+display: flex;
+
+
+flex-direction: column;
+
+gap: 10px;
+
+width: 300px;
+
+
+}
+
+.login-form input {
+padding: 10px;
+}
+
+.login-form button {
+padding: 10px;
+
+
+cursor: pointer;
+
+
+}
