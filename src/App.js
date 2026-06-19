@@ -8,6 +8,7 @@ import Login from "./pages/Login";
 import Home from "./pages/Home";
 import Clientes from "./pages/Clientes";
 import Produtos from "./pages/Produtos";
+import SalaDeReuniao from "./pages/SalaDeReuniao";
 
 function App() {
 
@@ -43,6 +44,13 @@ return (
                 path="/produtos"
                 element={
                     <Produtos />
+                }
+            />
+
+            <Route
+                path="/salas"
+                element={
+                    <SalaDeReuniao />
                 }
             />
 

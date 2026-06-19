@@ -21,6 +21,13 @@ function abrirProdutos() {
     );
 }
 
+function abrirSalas() {
+
+    navigate(
+        "/salas"
+    );
+}
+
 return (
 
     <div className="home-container">
@@ -47,6 +54,15 @@ return (
                 }
             >
                 Produtos
+            </button>
+
+            <button
+                className="card"
+                onClick={
+                    abrirSalas
+                }
+            >
+                Salas de Reunião
             </button>
 
         </div>
